@@ -1,6 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <string>
+#include <fstream>
 
 using namespace std;
 
@@ -19,7 +20,7 @@ void CompleteTask();
 int main() {
 	
 	char opc;
-	cout << "[1]Ad t\n[2]list t\n[3] delete t\n[4]Complet t" << endl;
+	cout << "[1]Add new Task\n[2]List All Task\n[3]Delete Task\n[4]Complet Task\n[5]List All Task done" << endl;
 	while (true) {
 		cin >> opc;
 		switch (opc) {
@@ -36,7 +37,7 @@ int main() {
 			CompleteTask();
 			break;
 		}
-		cout << "[1]Ad t\n[2]list t\n[3] delete t\n[4]Complet t" << endl;
+		cout << "[1]Add new Task\n[2]List All Task\n[3]Delete Task\n[4]Complet Task\n[5]List All Task done" << endl;
 	}	
 }
 
@@ -54,7 +55,7 @@ void ListTask() {
 	if (task.empty()) {
 
 		cout<<"List empty!!!"<<endl;
-		AddTask();//caso a lista esteja vazia ele chama a funcao addlista automaticamente
+		AddTask();//caso a lista esteja vazia ele chama a funcao addtask automaticamente
 	}
 	else{
 
